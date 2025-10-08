@@ -7,7 +7,12 @@
            class="sapUiResponsiveMargin"
            width="auto">
         <content>
-            <Button class="sapUiSmallMargin" 
+            <Button id="helloDialogButton" 
+                    icon="sap-icon://world"
+                    class="sapUiSmallMarginEnd" 
+                    text="{i18n>openDialogButtonText}" 
+                    press=".onOpenDialog"/>
+            <Button class="sapUiSmallMarginEnd" 
                     text="{i18n>showHelloButtonText}" 
                     press=".onShowHello"/>
             <Input 
