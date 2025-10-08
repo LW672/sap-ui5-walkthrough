@@ -1,0 +1,22 @@
+<mvc:View
+    controllerName="sap.ui.demo.walkthrough.controller.HelloPanel"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true">
+    <Panel headerText="{i18n>helloPanelTitle}"
+           class="sapUiResponsiveMargin"
+           width="auto">
+        <content>
+            <Button class="sapUiSmallMargin" 
+                    text="{i18n>showHelloButtonText}" 
+                    press=".onShowHello"/>
+            <Input 
+                value="{/recipient/name}" 
+                description ="{i18n>inputDescription}"
+                valueLiveUpdate="true"
+                width="60%"/>
+            <Text text="{i18n>helloMessage} {/recipient/name}!"
+                  class="sapUiSmallMargin"/>
+        </content>
+    </Panel>    
+</mvc:View>
