@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/core/UIComponent","sap/ui/model/json/JSONModel","sap/ui/model/resource/ResourceModel"],function(e,o,n){"use strict";return e.extend("sap.ui.demo.walkthrough.Component",{metadata:{manifest:"json"},init:function(){e.prototype.init.apply(this,arguments);var t={recipient:{name:"UI5"}};var i=new o(t);this.setModel(i);var a=new n({bundleName:"sap.ui.demo.walkthrough.i18n.i18n",supportedLocales:[""],fallbackLocale:""});this.setModel(a,"i18n")}})});
+//# sourceMappingURL=component.js.map

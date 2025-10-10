@@ -1,0 +1,19 @@
+<core:FragmentDefinition xmlns:sap="sap.m" xmlns:core="sap.ui.core">
+    <sap:Dialog
+        id="helloDialog"
+        title="Hello {/recipient/name}">
+        <sap:content>
+            <core:Icon src="sap-icon://hello-world" size="8rem" class="sapUiMediumMargin"/>
+        </sap:content>
+        <sap:content>
+            <sap:Text text="{i18n>dialogText}"/>
+        </sap:content>
+        
+        <sap:beginButton>
+            <sap:Button
+                text="{i18n>dialogCloseButtonText}"
+                press=".onCloseDialog"/>
+        </sap:beginButton>
+
+    </sap:Dialog>
+</core:FragmentDefinition>

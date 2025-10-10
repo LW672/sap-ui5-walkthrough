@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
+    "start": "ui5 serve --open index.html",
+    "build": "ui5 build preload --clean-dest --dest dist",
+    "build:mta": "mbt build",
+    "deploy:cf": "cf deploy mta_archives/sap.ui.demo.walkthrough_1.0.0.mtar",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

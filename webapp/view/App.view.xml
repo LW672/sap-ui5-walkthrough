@@ -6,8 +6,10 @@
     <Shell >
         <App>
             <pages>
-                <Page 
-                    title="{i18n>homePageTitle}">
+                <Page title="{i18n>homePageTitle}">
+                <headerContent>
+                    <Button icon="sap-icon://world" tooltip="{i18n>homeButtonTooltip}" press=".onOpenDialog"/>
+                </headerContent>
                     <content>
                         <mvc:XMLView
                             viewName="sap.ui.demo.walkthrough.view.HelloPanel"

@@ -1,0 +1,28 @@
+_schema-version: "3.2"
+ID: sap.ui.demo.walkthrough
+version: 1.0.0
+description: A sample SAPUI5 walkthrough application
+
+parameters:
+  enable-parallel-deployments: true
+
+modules:
+  - name: sap-ui5-walkthrough
+    type: html5
+    path: webapp
+    build-parameters:
+      build-result: dist
+      builder: custom
+      commands:
+        - npm install
+        - npm run build --prod
+      supported-platforms: []
+    requires:
+      - name: sap-ui5-walkthrough-destination-service
+
+resources:
+  - name: sap-ui5-walkthrough-destination-service
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: destination
+      service-plan: lite
